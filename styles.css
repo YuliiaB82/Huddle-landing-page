@@ -84,7 +84,7 @@ body {
     font-style: normal;
     font-size: 18px;
     margin: auto;
-    padding: 30px;
+    padding: 40px;
 }
 
 h1 {
@@ -92,6 +92,13 @@ h1 {
     font-weight: 500;
     font-style: normal;
     font-size: 34px;
+}
+header {
+    padding: 0px 0px 60px 0px;
+}
+header svg {
+    width: 24%;
+    height: auto;
 }
 button {
     color: hsl(257, 40%, 49%);
@@ -104,8 +111,8 @@ button {
     align-items: center;
     margin-top: 20px;
     width: auto;
-    max-width: 160px;
-    min-width: none;
+    max-width: 200px;
+    min-width: 160px;
     box-shadow: 1px 1px 5px rgba(0, 0, 0, 0.1);
 }
 button:hover {
@@ -116,13 +123,12 @@ button:hover {
     flex-direction: row;
     display: flex;
     justify-content: space-between;
-    align-items: left;
 }
 .section_text {
     flex-direction: column;
     text-align: left;
     display: flex;
-    padding: 20px;
+    padding: 30px;
 }
 
 .header svg{
@@ -137,6 +143,7 @@ button:hover {
     display: flex;
     gap: 24px;
     font-size: 34px;
+    padding: 60px 0px 0px 0px;
 }
 .footer-icons a{
     color: white;
@@ -161,8 +168,12 @@ button:hover {
         align-items: center;
         
     }
+    header {
+    padding: 0px 0px 20px 0px;
+}
     header svg {
-        max-width: 40%;
+      width: 28%;
+      height: auto;
     }
     .section_img {
         max-width: 100%;
